@@ -1,0 +1,129 @@
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: linear-gradient(to right, #312d31, #9c179c);
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.signup-container,
+.login-container {
+  width: 320px;
+  max-width: 90%;
+  padding: 25px;
+
+  border-radius: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+}
+
+.signup-container {
+  background-color: #d6bbd4;
+}
+
+.login-container {
+    background-color: #d6bbd4;
+}
+.signup-container h1,
+.login-container h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 26px;
+  font-weight: bold;
+}
+.signup-container h1 {
+  color: #7a1072;
+}
+.login-container h1 {
+  color: #7a1072;
+}
+.signup-container label,
+.login-container label {
+  display: block;
+  margin-bottom: 6px;
+  margin-top: 10px;
+  font-weight: bold;
+  color: #201e1e;
+}
+.signup-container input,
+.login-container input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 12px;
+
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  outline: none;
+  box-sizing: border-box;
+
+  transition: 0.2s ease;
+}
+.signup-container input:focus,
+.login-container input:focus {
+  border-color: #7a1072;
+  box-shadow: 0 0 0 3px rgba(199, 60, 60, 0.25);
+}
+.signup-container button,
+.login-container button {
+  width: 100%;
+  margin-top: 10px;
+  padding: 12px;
+
+  background-color: #7a1072;
+  color: white;
+
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+
+  font-size: 16px;
+  font-weight: bold;
+
+  transition: 0.2s ease;
+}
+
+.signup-container button:hover,
+.login-container button:hover {
+  background-color: #333;
+  color: #ffb3c6;
+  transform: translateY(-2px);
+}
+.login-link ,
+.signup-link{
+  text-align: center;
+  margin-top: 15px;
+  font-size: 14px;
+  font-family: Arial, Helvetica, sans-serif;   
+  color: white;        
+  width:100%;                      
+}
+
+.login-link a,
+.signup-link a {
+  color: #ffd700;           
+  font-weight: bold;
+  text-decoration: none;
+  margin-left: 4px;
+  padding-bottom: 2px;
+  border-bottom: 2px solid transparent;
+  transition: 0.2s ease;
+}
+
+.login-link a:hover,
+.signup-link a:hover {
+  border-bottom: 2px solid #ffd700;
+  color: #ffffff;
+}
+.error {
+  display: block;
+  margin-top: -8px;
+  margin-bottom: 10px;
+  font-size: 13px;
+  color: red;
+  font-family: Arial, Helvetica, sans-serif;
+}
